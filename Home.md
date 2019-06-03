@@ -2,4 +2,4 @@
 
 ### Get started
 
-See [this page](https://github.com/beagle-barks/material_segmented_control/wiki/MaterialSegmentedControl) to read through the Wiki
+See [this page](https://github.com/beagle-barks/material_segmented_control/wiki/Material-Segmented-Control) to read through the Wiki
