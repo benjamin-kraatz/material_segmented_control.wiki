@@ -33,6 +33,8 @@ The children must be inside a map with an index and a widget. These indices can 
 
 > See our [styling guidelines](https://github.com/beagle-barks/material_segmented_control/wiki/Styleguide) to make sure not to make this control too complex for the end-user.
 
+The size of a widget does not matter; a segment's width is sized by the widest child.
+
 ### Control itself
 
 In a widget tree, add MSC itself. Here's an example on how you could achieve.
