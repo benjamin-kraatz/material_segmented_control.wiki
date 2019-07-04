@@ -1,5 +1,3 @@
-# Documentation
-
 > **this page is currently under development**
 
 ### What this page is for
