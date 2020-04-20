@@ -1,1 +1,1 @@
-(C) 2019 Benjamin Kraatz, Beagle Barks.
+Benjamin Kraatz, Beagle Barks.
